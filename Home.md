@@ -1,6 +1,6 @@
 Welcome to the kzoovapor wiki!
 
-Activity:
+# **Activity:**
 
 **ListPageActivity** -- nav page;  
 
@@ -26,7 +26,8 @@ Activity:
 
 **JuiceTourActivity** (webview) -- displays kvs.com leaderboards  
 
-Layout:
+# Layout:  
+
 **activity_listpage** -- linear layout w nested imageview + buttons?
                          create styles for buttons
 
