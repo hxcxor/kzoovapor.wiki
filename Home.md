@@ -1,4 +1,8 @@
-Welcome to the kzoovapor wiki!
+**Presentation**:
+Powerpoint Online - https://office.live.com/start/PowerPoint.aspx
+
+User: CIS4700TEAM3@gmail.com
+Pass: SepiaDocRea
 
 # **Activity:**
 
